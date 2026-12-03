@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# PyAutoFit output: generated, far too large to commit
+/output/
+
+# HPC run products: dataset lists written by submit_mgl_batch.sh and the job caches
+/dataset_lists/
+/.cache/
+
+# Throwaway plots and data dumps
+scripts/scratch/

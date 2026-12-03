@@ -1,0 +1,8 @@
+{
+    "pixel_scale": 0.1,
+    "mask_radius": 9.0,
+    "mask_centre": [
+        0.0,
+        -3.0
+    ]
+}

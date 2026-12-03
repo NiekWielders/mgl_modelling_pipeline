@@ -1,0 +1,16 @@
+{
+    "type": "instance",
+    "class_path": "autoarray.structures.grids.irregular_2d.Grid2DIrregular",
+    "arguments": {
+        "values": {
+            "type": "ndarray",
+            "array": [
+                [
+                    0.1352421583776433,
+                    -0.15123224543621916
+                ]
+            ],
+            "dtype": "float64"
+        }
+    }
+}
